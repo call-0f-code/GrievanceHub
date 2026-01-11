@@ -125,7 +125,7 @@ graph TD
 
 - Node.js 20+ or Bun runtime
 - PostgreSQL 15+
-- Redis (local reids setup) (for queue management)
+- Redis (local redis setup) (for queue management)
 - Supabase account (for storage)
 - Google Gemini API key
 
@@ -232,7 +232,7 @@ GFGBQ-Team-call-of-code/
 | **Harish Narote** | [@Harish-Naruto](https://github.com/Harish-Naruto) |
 | **Samarth Lad**      | [@samrth07](https://github.com/samrth07) |
 | **Sherin Thomas**   | [@Sherin-2711](https://github.com/Sherin-2711) |
-| **shruti Jadhav**   | [@shrutiiiyet](https://github.com/shrutiiiyet) |
+| **Shruti Jadhav**   | [@shrutiiiyet](https://github.com/shrutiiiyet) |
 
 
 ## Available Scripts
